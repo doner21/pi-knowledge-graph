@@ -1,0 +1,8 @@
+# OS files
+.DS_Store
+Thumbs.db
+nul
+
+# Obsidian workspace config (user-specific)
+.obsidian/workspace.json
+.obsidian/workspace
